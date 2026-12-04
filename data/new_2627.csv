@@ -109,6 +109,26 @@ E0,2026-11-21,Newcastle,Arsenal,2,2
 E0,2026-11-22,Hull,Brighton,2,0
 E0,2026-11-22,Liverpool,Man United,4,0
 E0,2026-11-23,Brentford,Everton,4,0
+E0,2026-11-27,Nott'm Forest,Chelsea,3,2
+E0,2026-11-28,Leeds,Coventry,3,0
+E0,2026-11-28,Man United,Brentford,0,4
+E0,2026-11-28,Ipswich,Aston Villa,2,2
+E0,2026-11-29,Everton,Liverpool,1,1
+E0,2026-11-29,Brighton,Newcastle,0,1
+E0,2026-11-29,Crystal Palace,Hull,2,3
+E0,2026-11-29,Fulham,Bournemouth,1,2
+E0,2026-11-29,Sunderland,Tottenham,0,2
+E0,2026-11-29,Arsenal,Man City,2,2
+E0,2026-12-01,Coventry,Ipswich,2,0
+E0,2026-12-02,Chelsea,Crystal Palace,2,1
+E0,2026-12-02,Hull,Nott'm Forest,1,1
+E0,2026-12-02,Liverpool,Sunderland,2,1
+E0,2026-12-02,Man City,Leeds,2,0
+E0,2026-12-02,Aston Villa,Everton,2,1
+E0,2026-12-02,Bournemouth,Brighton,0,0
+E0,2026-12-02,Brentford,Arsenal,1,1
+E0,2026-12-02,Newcastle,Man United,2,1
+E0,2026-12-03,Tottenham,Fulham,1,1
 E1,2026-08-14,Wolves,Blackburn,2,2
 E1,2026-08-15,Bolton,Preston,2,1
 E1,2026-08-15,Bristol City,Millwall,0,2
@@ -313,6 +333,18 @@ E1,2026-11-25,Bolton,West Brom,1,3
 E1,2026-11-25,Burnley,Birmingham,0,2
 E1,2026-11-25,Watford,Blackburn,0,1
 E1,2026-11-25,Stoke,Millwall,2,1
+E1,2026-11-27,Southampton,Middlesbrough,2,0
+E1,2026-11-28,Blackburn,Charlton,1,0
+E1,2026-11-28,Lincoln,Wolves,0,0
+E1,2026-11-28,Preston,Norwich,1,1
+E1,2026-11-28,Birmingham,Bolton,2,4
+E1,2026-11-28,Derby,Watford,0,0
+E1,2026-11-28,Millwall,Burnley,0,1
+E1,2026-11-28,QPR,Sheffield United,1,1
+E1,2026-11-28,West Brom,Bristol City,1,0
+E1,2026-11-28,West Ham,Stoke,1,0
+E1,2026-11-28,Wrexham,Portsmouth,1,0
+E1,2026-11-29,Swansea,Cardiff,3,0
 SP1,2026-08-15,Alaves,Getafe,3,0
 SP1,2026-08-15,Sevilla,Vallecano,2,1
 SP1,2026-08-16,Santander,Villarreal,2,2
@@ -442,6 +474,18 @@ SP1,2026-11-22,Santander,Sociedad,3,2
 SP1,2026-11-22,Osasuna,Malaga,1,0
 SP1,2026-11-22,Getafe,Ath Madrid,0,3
 SP1,2026-11-23,Levante,Elche,1,1
+SP1,2026-11-27,Levante,Santander,1,3
+SP1,2026-11-28,Betis,Vallecano,0,1
+SP1,2026-11-28,Malaga,Ath Bilbao,3,4
+SP1,2026-11-28,Elche,Ath Madrid,2,3
+SP1,2026-11-28,Real Madrid,Alaves,1,2
+SP1,2026-11-29,Valencia,Osasuna,1,1
+SP1,2026-11-29,La Coruna,Barcelona,1,5
+SP1,2026-11-29,Celta,Villarreal,1,2
+SP1,2026-11-29,Sociedad,Sevilla,2,4
+SP1,2026-11-30,Espanol,Getafe,0,0
+SP1,2026-12-02,Sociedad,Real Madrid,0,4
+SP1,2026-12-02,Barcelona,Ath Madrid,2,1
 I1,2026-08-22,Inter,Monza,4,1
 I1,2026-08-22,Udinese,Como,1,1
 I1,2026-08-22,Genoa,Napoli,0,2
@@ -562,6 +606,16 @@ I1,2026-11-22,Sassuolo,Genoa,0,2
 I1,2026-11-22,Milan,Frosinone,5,1
 I1,2026-11-22,Atalanta,Inter,4,4
 I1,2026-11-23,Monza,Fiorentina,3,0
+I1,2026-11-27,Venezia,Bologna,0,0
+I1,2026-11-28,Frosinone,Parma,3,0
+I1,2026-11-28,Torino,Lazio,1,2
+I1,2026-11-28,Inter,Genoa,4,0
+I1,2026-11-29,Udinese,Fiorentina,1,0
+I1,2026-11-29,Sassuolo,Napoli,0,0
+I1,2026-11-29,Roma,Monza,4,0
+I1,2026-11-29,Como,Juventus,3,0
+I1,2026-11-30,Lecce,Atalanta,1,2
+I1,2026-11-30,Cagliari,Milan,0,1
 F1,2026-08-21,Marseille,Strasbourg,4,0
 F1,2026-08-22,Lens,Auxerre,5,2
 F1,2026-08-22,Le Mans,Brest,2,2
@@ -661,6 +715,15 @@ F1,2026-11-21,Strasbourg,Brest,0,1
 F1,2026-11-22,Paris FC,Angers,4,0
 F1,2026-11-22,Lorient,Rennes,1,1
 F1,2026-11-22,Marseille,Le Mans,2,3
+F1,2026-11-27,Brest,Paris FC,1,0
+F1,2026-11-28,Angers,Lens,2,5
+F1,2026-11-28,Le Havre,Strasbourg,1,3
+F1,2026-11-28,Le Mans,Lille,2,1
+F1,2026-11-28,Nice,Troyes,4,1
+F1,2026-11-28,Paris SG,Lorient,2,0
+F1,2026-11-29,Auxerre,Marseille,0,2
+F1,2026-11-29,Toulouse,Rennes,3,2
+F1,2026-11-29,Lyon,Monaco,1,3
 D1,2026-08-28,Bayern Munich,Stuttgart,5,1
 D1,2026-08-29,Elversberg,Leverkusen,3,2
 D1,2026-08-29,FC Koln,Hoffenheim,3,2
@@ -751,6 +814,15 @@ D1,2026-11-21,Union Berlin,RB Leipzig,1,5
 D1,2026-11-21,Schalke 04,Stuttgart,0,0
 D1,2026-11-22,Augsburg,Mainz,3,1
 D1,2026-11-22,Werder Bremen,Hamburg,4,0
+D1,2026-11-27,Werder Bremen,M'gladbach,3,3
+D1,2026-11-28,FC Koln,Elversberg,5,0
+D1,2026-11-28,Hamburg,Bayern Munich,0,0
+D1,2026-11-28,Mainz,Union Berlin,2,1
+D1,2026-11-28,Paderborn,Schalke 04,8,1
+D1,2026-11-28,Stuttgart,Ein Frankfurt,2,2
+D1,2026-11-29,Freiburg,RB Leipzig,2,2
+D1,2026-11-29,Hoffenheim,Augsburg,0,4
+D1,2026-11-29,Dortmund,Leverkusen,1,2
 E2,2026-08-15,Notts County,Leicester,1,1
 E2,2026-08-15,Oxford,Milton Keynes Dons,2,2
 E2,2026-08-15,Reading,Luton,3,4
@@ -930,6 +1002,30 @@ E2,2026-11-24,Blackpool,Leicester,1,1
 E2,2026-11-24,Bradford,Barnsley,3,0
 E2,2026-11-24,Bromley,Wycombe,1,1
 E2,2026-11-24,Stevenage,Sheffield Weds,0,0
+E2,2026-11-26,Doncaster,Huddersfield,2,3
+E2,2026-11-28,Milton Keynes Dons,Notts County,0,0
+E2,2026-11-28,Peterboro,Cambridge,1,2
+E2,2026-11-28,AFC Wimbledon,Barnsley,2,0
+E2,2026-11-28,Bromley,Burton,0,3
+E2,2026-11-28,Leicester,Mansfield,1,0
+E2,2026-11-28,Luton,Oxford,2,2
+E2,2026-11-28,Sheffield Weds,Reading,1,4
+E2,2026-11-28,Stevenage,Blackpool,0,0
+E2,2026-11-28,Stockport,Leyton Orient,1,2
+E2,2026-11-28,Wigan,Plymouth,1,1
+E2,2026-11-28,Wycombe,Bradford,2,2
+E2,2026-12-01,Leyton Orient,Peterboro,2,1
+E2,2026-12-01,Barnsley,Wycombe,2,2
+E2,2026-12-01,Blackpool,Luton,0,2
+E2,2026-12-01,Bradford,Milton Keynes Dons,1,1
+E2,2026-12-01,Burton,Wigan,1,1
+E2,2026-12-01,Cambridge,Leicester,3,0
+E2,2026-12-01,Huddersfield,Stevenage,1,0
+E2,2026-12-01,Mansfield,Stockport,0,2
+E2,2026-12-01,Notts County,AFC Wimbledon,1,1
+E2,2026-12-01,Oxford,Sheffield Weds,2,1
+E2,2026-12-01,Plymouth,Bromley,2,2
+E2,2026-12-01,Reading,Doncaster,1,2
 E3,2026-08-15,Newport County,Rochdale,3,0
 E3,2026-08-15,Oldham,Port Vale,2,0
 E3,2026-08-15,Accrington,Colchester,2,2
@@ -1118,6 +1214,29 @@ E3,2026-11-21,Tranmere,Colchester,2,1
 E3,2026-11-21,York,Walsall,0,0
 E3,2026-11-24,Crawley Town,Barnet,0,0
 E3,2026-11-24,Port Vale,Northampton,1,1
+E3,2026-11-28,Bristol Rvs,Tranmere,1,3
+E3,2026-11-28,Exeter,Crawley Town,0,0
+E3,2026-11-28,Colchester,York,2,1
+E3,2026-11-28,Crewe,Grimsby,2,3
+E3,2026-11-28,Fleetwood Town,Accrington,1,1
+E3,2026-11-28,Port Vale,Newport County,3,2
+E3,2026-11-28,Rochdale,Barnet,2,1
+E3,2026-11-28,Rotherham,Oldham,5,0
+E3,2026-11-28,Salford,Gillingham,1,2
+E3,2026-11-28,Shrewsbury,Cheltenham,1,3
+E3,2026-11-28,Swindon,Chesterfield,0,2
+E3,2026-11-28,Walsall,Northampton,3,0
+E3,2026-12-01,Accrington,Crewe,0,2
+E3,2026-12-01,Barnet,Rotherham,3,0
+E3,2026-12-01,Cheltenham,Rochdale,1,2
+E3,2026-12-01,Chesterfield,Exeter,1,0
+E3,2026-12-01,Crawley Town,Port Vale,0,3
+E3,2026-12-01,Gillingham,Swindon,1,0
+E3,2026-12-01,Grimsby,Colchester,2,1
+E3,2026-12-01,Newport County,Walsall,2,2
+E3,2026-12-01,Northampton,Fleetwood Town,0,1
+E3,2026-12-01,Oldham,Bristol Rvs,0,0
+E3,2026-12-01,York,Shrewsbury,4,1
 EC,2026-08-08,Altrincham,Southend,1,3
 EC,2026-08-08,Boreham Wood,Tamworth,3,3
 EC,2026-08-08,Boston Utd,Aldershot,0,1
@@ -1342,6 +1461,17 @@ EC,2026-11-24,Woking,Worthing,4,3
 EC,2026-11-25,Boreham Wood,Aldershot,4,1
 EC,2026-11-25,Harrogate,Kidderminster,3,1
 EC,2026-11-25,Hartlepool,Solihull,2,0
+EC,2026-11-27,Scunthorpe,Wealdstone,4,1
+EC,2026-11-28,Fylde,Aldershot,0,1
+EC,2026-11-28,Woking,Barrow,1,2
+EC,2026-11-28,Altrincham,Worthing,2,2
+EC,2026-11-28,Boreham Wood,Gateshead,3,1
+EC,2026-11-28,Boston Utd,Kidderminster,0,2
+EC,2026-11-28,Carlisle,Sutton,3,0
+EC,2026-11-28,Eastleigh,Halifax,3,1
+EC,2026-11-28,Forest Green,Tamworth,3,1
+EC,2026-11-28,Hornchurch,Solihull,1,0
+EC,2026-11-28,Hartlepool,Southend,1,2
 SC0,2026-07-31,Dundee United,Rangers,1,1
 SC0,2026-08-01,Falkirk,St Mirren,0,2
 SC0,2026-08-01,Aberdeen,Hearts,2,1
@@ -1425,6 +1555,18 @@ SC0,2026-11-21,Dundee,Hearts,0,8
 SC0,2026-11-21,Motherwell,Rangers,1,2
 SC0,2026-11-24,Hibernian,Dundee,2,1
 SC0,2026-11-24,Rangers,Aberdeen,3,2
+SC0,2026-11-28,Aberdeen,Dundee,2,0
+SC0,2026-11-28,Dundee United,St Johnstone,2,7
+SC0,2026-11-28,Rangers,Falkirk,2,1
+SC0,2026-11-28,St Mirren,Kilmarnock,1,4
+SC0,2026-11-28,Motherwell,Hibernian,3,0
+SC0,2026-11-29,Hearts,Celtic,3,1
+SC0,2026-12-02,Dundee,Celtic,1,3
+SC0,2026-12-02,Falkirk,Motherwell,1,1
+SC0,2026-12-02,Hearts,Aberdeen,4,1
+SC0,2026-12-02,Kilmarnock,Hibernian,1,2
+SC0,2026-12-02,Rangers,Dundee United,3,0
+SC0,2026-12-02,St Johnstone,St Mirren,1,4
 SC1,2026-08-01,Ayr,Arbroath,2,0
 SC1,2026-08-01,Inverness C,Dunfermline,0,0
 SC1,2026-08-01,Livingston,Queens Park,2,0
@@ -1502,6 +1644,7 @@ SC1,2026-11-20,Inverness C,Ayr,0,0
 SC1,2026-11-21,Arbroath,Stenhousemuir,2,1
 SC1,2026-11-21,Queens Park,Livingston,1,4
 SC1,2026-11-21,Raith Rvs,Partick,0,2
+SC1,2026-12-01,Dunfermline,Arbroath,1,0
 SC2,2026-08-01,Alloa,East Fife,0,0
 SC2,2026-08-01,Cove Rangers,Airdrie Utd,0,0
 SC2,2026-08-01,East Kilbride,Queen of Sth,5,1
@@ -1817,6 +1960,17 @@ SP2,2026-11-22,Celta B,Valladolid,1,1
 SP2,2026-11-22,Girona,Eibar,2,1
 SP2,2026-11-22,Burgos,Albacete,1,0
 SP2,2026-11-23,Ceuta,Almeria,2,3
+SP2,2026-11-27,Leganes,Sabadell,0,0
+SP2,2026-11-28,Las Palmas,Andorra,4,1
+SP2,2026-11-28,Albacete,Tenerife,4,0
+SP2,2026-11-28,Eldense,Girona,3,2
+SP2,2026-11-28,Eibar,Burgos,3,0
+SP2,2026-11-28,Valladolid,Sociedad B,3,1
+SP2,2026-11-29,Granada,Ceuta,3,1
+SP2,2026-11-29,Mallorca,Castellon,0,0
+SP2,2026-11-29,Cadiz,Cordoba,1,3
+SP2,2026-11-29,Almeria,Sp Gijon,1,0
+SP2,2026-11-30,Oviedo,Celta B,2,2
 I2,2026-08-21,Vicenza,Catanzaro,3,2
 I2,2026-08-22,Carrarese,Mantova,1,2
 I2,2026-08-22,Sudtirol,Virtus Entella,1,0
@@ -1947,6 +2101,16 @@ I2,2026-11-25,Cremonese,Avellino,0,1
 I2,2026-11-25,Mantova,Arezzo,3,0
 I2,2026-11-25,Padova,Sampdoria,1,2
 I2,2026-11-25,Pisa,Modena,1,1
+I2,2026-11-28,Ascoli,Virtus Entella,2,0
+I2,2026-11-28,Carrarese,Juve Stabia,3,1
+I2,2026-11-28,Empoli,Verona,2,2
+I2,2026-11-28,Vicenza,Cesena,1,1
+I2,2026-11-28,Palermo,Benevento,3,0
+I2,2026-11-29,Modena,Padova,3,0
+I2,2026-11-29,Sudtirol,Mantova,0,2
+I2,2026-11-29,Sampdoria,Cremonese,1,2
+I2,2026-11-29,Arezzo,Pisa,1,0
+I2,2026-11-30,Catanzaro,Avellino,2,1
 F2,2026-08-08,Boulogne,Nancy,0,0
 F2,2026-08-08,Clermont,Reims,0,0
 F2,2026-08-08,Dunkerque,Grenoble,4,2
@@ -2172,6 +2336,15 @@ D2,2026-11-21,St Pauli,Bochum,2,0
 D2,2026-11-22,Cottbus,Hertha,0,4
 D2,2026-11-22,Kaiserslautern,Dresden,2,2
 D2,2026-11-22,Karlsruhe,Osnabruck,0,0
+D2,2026-11-27,Bochum,Darmstadt,2,0
+D2,2026-11-27,Heidenheim,Nurnberg,3,1
+D2,2026-11-28,Dresden,St Pauli,2,1
+D2,2026-11-28,Hertha,Karlsruhe,4,0
+D2,2026-11-28,Holstein Kiel,Kaiserslautern,3,0
+D2,2026-11-28,Osnabruck,Hannover,0,1
+D2,2026-11-29,Braunschweig,Wolfsburg,1,1
+D2,2026-11-29,Greuther Furth,Bielefeld,0,0
+D2,2026-11-29,Magdeburg,Cottbus,2,1
 N1,2026-08-07,Cambuur,Excelsior,0,4
 N1,2026-08-08,Nijmegen,Telstar,1,2
 N1,2026-08-08,Go Ahead Eagles,Willem II,4,1
@@ -2289,6 +2462,15 @@ N1,2026-11-22,Twente,Willem II,2,1
 N1,2026-11-22,Ajax,Den Haag,3,0
 N1,2026-11-22,Sparta Rotterdam,AZ Alkmaar,1,5
 N1,2026-11-22,Go Ahead Eagles,For Sittard,0,1
+N1,2026-11-27,Groningen,Willem II,1,1
+N1,2026-11-28,Excelsior,Telstar,1,0
+N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,4,0
+N1,2026-11-28,Cambuur,Sparta Rotterdam,2,2
+N1,2026-11-29,Den Haag,Utrecht,3,4
+N1,2026-11-29,Feyenoord,Ajax,1,1
+N1,2026-11-29,For Sittard,Heerenveen,1,2
+N1,2026-11-29,Zwolle,AZ Alkmaar,1,1
+N1,2026-11-29,Nijmegen,Twente,0,1
 P1,2026-08-07,Estoril,Famalicao,1,1
 P1,2026-08-08,Maritimo,Casa Pia,1,0
 P1,2026-08-08,Guimaraes,Arouca,0,1
@@ -2387,6 +2569,15 @@ P1,2026-11-08,Santa Clara,Gil Vicente,1,2
 P1,2026-11-08,Guimaraes,Porto,1,2
 P1,2026-11-08,Estrela,Benfica,2,3
 P1,2026-11-08,Rio Ave,Sp Braga,0,1
+P1,2026-11-27,Maritimo,Nacional,1,2
+P1,2026-11-28,Arouca,Rio Ave,0,0
+P1,2026-11-28,Moreirense,Santa Clara,0,2
+P1,2026-11-28,Academico Viseu,Alverca,1,2
+P1,2026-11-28,Guimaraes,Estrela,1,1
+P1,2026-11-29,Gil Vicente,Estoril,4,1
+P1,2026-11-29,Porto,Sp Lisbon,2,0
+P1,2026-11-30,Benfica,Famalicao,4,0
+P1,2026-11-30,Casa Pia,Sp Braga,1,1
 B1,2026-08-07,Club Brugge,Kortrijk,3,0
 B1,2026-08-08,Standard,Cercle Brugge,2,2
 B1,2026-08-08,St Truiden,Lommel SK,1,1
@@ -2495,6 +2686,15 @@ B1,2026-11-22,Beveren,Gent,1,0
 B1,2026-11-22,Kortrijk,St. Gilloise,0,1
 B1,2026-11-22,Anderlecht,Oud-Heverlee Leuven,1,0
 B1,2026-11-22,Lommel SK,Standard,1,2
+B1,2026-11-27,Oud-Heverlee Leuven,Kortrijk,2,2
+B1,2026-11-28,Westerlo,RAAL La Louviere,0,2
+B1,2026-11-28,Cercle Brugge,Mechelen,3,1
+B1,2026-11-28,Charleroi,Beveren,0,0
+B1,2026-11-28,Lommel SK,Waregem,0,1
+B1,2026-11-29,St Truiden,Genk,3,3
+B1,2026-11-29,Antwerp,Anderlecht,0,1
+B1,2026-11-29,Standard,Club Brugge,3,1
+B1,2026-11-29,St. Gilloise,Gent,3,1
 T1,2026-08-14,Galatasaray,Corum,2,2
 T1,2026-08-15,Kasimpasa,Trabzonspor,1,1
 T1,2026-08-15,Konyaspor,Rizespor,0,1
@@ -2603,6 +2803,15 @@ T1,2026-11-22,Kasimpasa,Alanyaspor,2,1
 T1,2026-11-22,Konyaspor,Besiktas,2,4
 T1,2026-11-22,Trabzonspor,Eyupspor,1,0
 T1,2026-11-23,Buyuksehyr,Corum,4,2
+T1,2026-11-27,Alanyaspor,Konyaspor,1,2
+T1,2026-11-27,Rizespor,Kasimpasa,3,2
+T1,2026-11-28,Samsunspor,Genclerbirligi,3,1
+T1,2026-11-28,Gaziantep,Amedspor,1,2
+T1,2026-11-29,Corum,Kocaelispor,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,1,5
+T1,2026-11-29,Fenerbahce,Erzurumspor,3,0
+T1,2026-11-30,Goztep,Trabzonspor,0,1
+T1,2026-11-30,Besiktas,Galatasaray,1,1
 G1,2026-08-22,AEK,Iraklis,4,0
 G1,2026-08-22,Kalamata,Aris,2,3
 G1,2026-08-22,Olympiakos,Atromitos,1,0
@@ -2679,3 +2888,10 @@ G1,2026-11-22,Panathinaikos,OFI Crete,2,0
 G1,2026-11-22,Olympiakos,Iraklis,6,2
 G1,2026-11-22,PAOK,Kifisia,4,0
 G1,2026-11-23,Asteras Tripolis,Aris,0,1
+G1,2026-11-28,Iraklis,Panetolikos,3,0
+G1,2026-11-28,Volos NFC,Asteras Tripolis,0,0
+G1,2026-11-28,Kifisia,Kalamata,2,2
+G1,2026-11-29,Atromitos,Panathinaikos,0,4
+G1,2026-11-29,OFI Crete,Levadeiakos,1,0
+G1,2026-11-29,Aris,Olympiakos,0,2
+G1,2026-11-29,AEK,PAOK,3,2
