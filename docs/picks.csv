@@ -1,126 +1,154 @@
 league,fixture,P_under,fair_odds,under_odds,exp_goals
-Primeira Liga,Santa Clara v Porto,0.687,1.46,1.88,1.96
-Premier League,Everton v Fulham,0.673,1.49,1.91,2.01
-Premier League,Tottenham v Arsenal,0.668,1.5,1.95,2.03
-Scot Championship,Queens Park v Arbroath,0.657,1.52,1.67,2.07
-Championship,Portsmouth v West Brom,0.653,1.53,1.73,2.09
-Primeira Liga,Rio Ave v Casa Pia,0.653,1.53,1.8,2.09
-Segunda,Burgos v Cadiz,0.638,1.57,1.75,2.14
-La Liga,Alaves v Espanol,0.628,1.59,1.73,2.18
-Ligue 1,Lille v Auxerre,0.62,1.61,2.0,2.21
-Segunda,Celta B v Mallorca,0.619,1.62,2.0,2.21
-Eng National League,Gateshead v Hornchurch,0.616,1.62,2.1,2.23
-Greek Super League,Panetolikos v Atromitos,0.616,1.62,1.7,2.23
-Championship,Charlton v Birmingham,0.614,1.63,1.91,2.23
-Serie A,Fiorentina v Cagliari,0.611,1.64,2.15,2.24
-Scot League One,Airdrie Utd v Peterhead,0.611,1.64,2.2,2.24
-Premier League,Nott'm Forest v Brighton,0.609,1.64,2.0,2.25
-Turkish Super Lig,Konyaspor v Gaziantep,0.606,1.65,2.0,2.26
-Ligue 2,Boulogne v Pau FC,0.601,1.66,1.62,2.28
-Serie B,Cesena v Carrarese,0.6,1.67,1.8,2.28
-Serie B,Virtus Entella v Empoli,0.597,1.68,1.8,2.3
-Scot League Two,Dumbarton v Stranraer,0.596,1.68,2.5,2.3
-Serie B,Avellino v Sudtirol,0.591,1.69,1.91,2.32
-Championship,Watford v Millwall,0.589,1.7,2.0,2.33
-Scot Championship,Stenhousemuir v Ayr,0.589,1.7,1.75,2.33
-Greek Super League,Asteras Tripolis v Kifisia,0.585,1.71,1.62,2.34
-Scot Championship,Livingston v Raith Rvs,0.581,1.72,1.7,2.36
-Ligue 2,Grenoble v Guingamp,0.577,1.73,1.85,2.37
-Primeira Liga,Sp Braga v Arouca,0.572,1.75,1.88,2.39
-Serie A,Genoa v Torino,0.565,1.77,1.65,2.42
-2.Bundesliga,Kaiserslautern v Greuther Furth,0.564,1.77,2.2,2.42
-Bundesliga,Union Berlin v Hamburg,0.561,1.78,2.0,2.43
-Primeira Liga,Alverca v Moreirense,0.56,1.78,1.8,2.44
-Turkish Super Lig,Genclerbirligi v Eyupspor,0.56,1.79,1.95,2.44
-Scot League One,Alloa v Cove Rangers,0.56,1.78,1.95,2.44
-Segunda,Sp Gijon v Granada,0.559,1.79,1.75,2.44
-Ligue 2,St Etienne v Nancy,0.557,1.8,1.85,2.45
-Premier League,Newcastle v Sunderland,0.553,1.81,2.0,2.46
-Serie A,Napoli v Lecce,0.552,1.81,2.45,2.47
-Championship,Stoke v QPR,0.551,1.81,1.73,2.47
-Championship,Bristol City v Swansea,0.548,1.83,1.91,2.48
-Turkish Super Lig,Kasimpasa v Goztep,0.537,1.86,2.02,2.53
-Serie A,Milan v Parma,0.535,1.87,2.5,2.53
-Segunda,Tenerife v Eldense,0.534,1.87,1.62,2.54
-Eng League Two,Walsall v Crawley Town,0.532,1.88,2.5,2.55
-La Liga,Vallecano v Levante,0.527,1.9,2.12,2.57
-Championship,Wolves v Southampton,0.527,1.9,2.1,2.57
-Segunda,Sociedad B v Leganes,0.521,1.92,2.1,2.59
-2.Bundesliga,Darmstadt v Braunschweig,0.516,1.94,2.3,2.61
-Eng League Two,Tranmere v Salford,0.516,1.94,2.0,2.61
-Primeira Liga,Estoril v Guimaraes,0.516,1.94,2.1,2.61
-La Liga,Osasuna v Elche,0.507,1.97,1.75,2.65
-2.Bundesliga,Hannover v Hertha,0.5,2.0,2.38,2.67
-Segunda,Castellon v Almeria,0.5,2.0,2.25,2.68
-Ligue 1,Strasbourg v Lorient,0.499,2.01,1.83,2.68
-Primeira Liga,Estrela v Gil Vicente,0.495,2.02,1.8,2.7
-Serie A,Juventus v Udinese,0.484,2.07,2.0,2.74
-Scot League One,Hamilton v East Kilbride,0.481,2.08,2.4,2.75
-Greek Super League,Panathinaikos v Aris,0.479,2.09,2.3,2.76
-Segunda,Ceuta v Albacete,0.478,2.09,2.1,2.77
-2.Bundesliga,Nurnberg v Bochum,0.477,2.1,2.3,2.77
-La Liga,Ath Madrid v Betis,0.476,2.1,2.55,2.77
-Scot Premiership,Hibernian v Rangers,0.471,2.12,2.38,2.79
-Scot Premiership,Dundee v Falkirk,0.467,2.14,2.1,2.81
-Eredivisie,For Sittard v Zwolle,0.46,2.17,2.2,2.84
-Eng National League,Yeovil v Hartlepool,0.458,2.18,2.3,2.85
-Ligue 1,Toulouse v Paris SG,0.456,2.19,3.1,2.86
-Serie A,Bologna v Roma,0.456,2.19,2.0,2.86
-2.Bundesliga,Karlsruhe v Holstein Kiel,0.454,2.2,2.3,2.86
-Scot Premiership,Aberdeen v Dundee United,0.445,2.25,2.45,2.9
-La Liga,Ath Bilbao v Real Madrid,0.443,2.26,2.7,2.91
-Scot League Two,Kelty Hearts v Spartans,0.442,2.26,2.15,2.92
-Eng National League,Aldershot v Forest Green,0.44,2.27,2.7,2.93
-Serie A,Lazio v Atalanta,0.437,2.29,2.7,2.94
-Ligue 2,Annecy v Laval,0.432,2.32,2.0,2.96
-Premier League,Brentford v Man City,0.431,2.32,2.55,2.97
-Championship,Norwich v Wrexham,0.429,2.33,2.0,2.97
-Ligue 2,Dunkerque v Red Star,0.428,2.34,2.1,2.98
-Segunda,Girona v Valladolid,0.426,2.35,2.1,2.99
-Championship,Middlesbrough v Derby,0.412,2.43,2.8,3.05
-Scot Premiership,Motherwell v Kilmarnock,0.411,2.43,2.55,3.05
-Eng League One,Peterboro v Oxford,0.409,2.44,2.4,3.06
-Ligue 2,Rodez v Reims,0.406,2.46,2.3,3.08
-Championship,Bolton v Blackburn,0.406,2.47,2.2,3.08
-Eng National League,Tamworth v Altrincham,0.401,2.5,2.38,3.1
-Eng National League,Solihull v Eastleigh,0.386,2.59,2.38,3.17
-Scot League Two,Elgin v Annan Athletic,0.383,2.61,2.2,3.19
-Eredivisie,Go Ahead Eagles v Twente,0.382,2.62,3.25,3.19
-Scot Championship,Morton v Inverness C,0.376,2.66,1.95,3.22
-Championship,Cardiff v Lincoln,0.373,2.68,2.63,3.23
-Ligue 1,Monaco v Angers,0.371,2.7,2.63,3.24
-Championship,Burnley v Preston,0.366,2.73,2.25,3.27
-Scot League Two,Forfar v Clyde,0.364,2.75,2.42,3.28
-2.Bundesliga,Bielefeld v Dresden,0.364,2.75,2.1,3.28
-Primeira Liga,Nacional v Benfica,0.361,2.77,3.25,3.29
-Segunda,Cordoba v Las Palmas,0.358,2.79,2.63,3.31
-Bundesliga,Freiburg v Hoffenheim,0.347,2.88,2.6,3.36
-Eng National League,Wealdstone v Woking,0.346,2.89,2.25,3.37
-Bundesliga,Augsburg v FC Koln,0.342,2.93,2.88,3.39
-Scot Premiership,St Mirren v Hearts,0.342,2.92,2.63,3.39
-Segunda,Andorra v Oviedo,0.339,2.95,1.85,3.4
-Premier League,Chelsea v Liverpool,0.339,2.95,2.7,3.4
-Ligue 1,Marseille v Nice,0.322,3.11,2.63,3.49
-Bundesliga,Ein Frankfurt v Werder Bremen,0.32,3.13,2.9,3.51
-Premier League,Aston Villa v Crystal Palace,0.314,3.18,2.4,3.54
-Championship,Sheffield United v West Ham,0.31,3.23,1.91,3.56
-Ligue 1,Rennes v Brest,0.308,3.25,2.25,3.57
-Eredivisie,Telstar v Groningen,0.303,3.3,2.45,3.6
-Eng National League,Worthing v Boston Utd,0.302,3.31,2.75,3.6
-Turkish Super Lig,Besiktas v Samsunspor,0.3,3.34,3.0,3.62
-Scot League One,Queen of Sth v Montrose,0.296,3.37,2.38,3.64
-Eredivisie,Sparta Rotterdam v Nijmegen,0.295,3.39,3.0,3.65
-Ligue 1,Lens v Le Havre,0.294,3.4,2.75,3.65
-Turkish Super Lig,Buyuksehyr v Fenerbahce,0.288,3.48,2.63,3.69
-Scot League Two,Stirling v Edinburgh City,0.283,3.53,2.38,3.71
-Turkish Super Lig,Galatasaray v Rizespor,0.28,3.57,3.1,3.73
-Greek Super League,PAOK v Volos NFC,0.278,3.6,3.0,3.75
-La Liga,Barcelona v Celta,0.275,3.64,4.1,3.77
-Scot Premiership,Celtic v St Johnstone,0.264,3.79,3.6,3.83
-Eredivisie,Ajax v Utrecht,0.263,3.81,3.5,3.84
-Eng National League,Southend v Harrogate,0.257,3.89,2.5,3.87
-Eredivisie,AZ Alkmaar v PSV Eindhoven,0.256,3.9,3.1,3.88
-La Liga,Villarreal v Sociedad,0.236,4.24,3.0,4.02
-Bundesliga,Leverkusen v M'gladbach,0.23,4.34,3.6,4.05
-Bundesliga,RB Leipzig v Mainz,0.186,5.39,3.5,4.4
-Scot League One,Ross County v East Fife,0.179,5.58,2.88,4.46
+Turkish Super Lig,Kocaelispor v Genclerbirligi,0.731,1.37,1.91,1.8
+Scot Championship,Dunfermline v Stenhousemuir,0.723,1.38,2.2,1.83
+La Liga,Espanol v Celta,0.715,1.4,1.73,1.86
+Serie B,Cremonese v Carrarese,0.693,1.44,1.8,1.94
+Premier League,Sunderland v Nott'm Forest,0.69,1.45,1.6,1.95
+Eng League One,Stevenage v Stockport,0.68,1.47,1.9,1.99
+Eng League One,Bradford v AFC Wimbledon,0.666,1.5,2.1,2.04
+Championship,Stoke v West Brom,0.659,1.52,1.73,2.06
+Eng League One,Notts County v Plymouth,0.656,1.52,2.02,2.08
+Serie B,Virtus Entella v Arezzo,0.654,1.53,1.65,2.08
+Serie A,Parma v Fiorentina,0.643,1.56,2.1,2.12
+Primeira Liga,Casa Pia v Nacional,0.638,1.57,1.67,2.14
+Eng League Two,Barnet v Northampton,0.635,1.57,1.95,2.15
+Serie A,Como v Bologna,0.635,1.58,2.05,2.16
+Scot Championship,Arbroath v Partick,0.633,1.58,1.95,2.16
+Ligue 2,Nancy v Clermont,0.625,1.6,1.8,2.19
+Greek Super League,Atromitos v Olympiakos,0.617,1.62,1.95,2.22
+Primeira Liga,Guimaraes v Alverca,0.615,1.63,1.85,2.23
+Serie A,Napoli v Milan,0.612,1.63,2.0,2.24
+Segunda,Eibar v Sp Gijon,0.61,1.64,1.83,2.25
+Serie B,Juve Stabia v Padova,0.604,1.66,1.85,2.27
+Eng League Two,Fleetwood Town v Swindon,0.604,1.65,2.2,2.27
+Championship,Portsmouth v Birmingham,0.591,1.69,1.75,2.32
+2.Bundesliga,Bielefeld v Kaiserslautern,0.583,1.72,1.95,2.35
+Scot Championship,Ayr v Livingston,0.578,1.73,1.91,2.37
+Ligue 2,Boulogne v Rodez,0.577,1.73,1.91,2.37
+Greek Super League,PAOK v Panathinaikos,0.576,1.73,2.0,2.37
+Premier League,Fulham v Brentford,0.573,1.74,2.1,2.39
+La Liga,Sociedad v Getafe,0.572,1.75,2.0,2.39
+Premier League,Brighton v Everton,0.571,1.75,2.15,2.4
+Eng League Two,Salford v Colchester,0.57,1.75,2.1,2.4
+Turkish Super Lig,Goztep v Konyaspor,0.569,1.76,1.87,2.4
+Championship,Charlton v Swansea,0.567,1.76,1.91,2.41
+Scot League Two,Dumbarton v Kelty Hearts,0.567,1.76,2.2,2.41
+Serie B,Sudtirol v Verona,0.565,1.77,1.83,2.42
+Greek Super League,Levadeiakos v Asteras Tripolis,0.564,1.77,1.52,2.42
+Primeira Liga,Estoril v Santa Clara,0.559,1.79,1.78,2.44
+2.Bundesliga,Holstein Kiel v Hannover,0.557,1.8,2.2,2.45
+Premier League,Arsenal v Bournemouth,0.556,1.8,2.05,2.45
+Premier League,Liverpool v Leeds,0.552,1.81,2.12,2.47
+Eng League Two,Crawley Town v Newport County,0.551,1.82,2.1,2.47
+Scot League Two,Stranraer v Forfar,0.55,1.82,2.38,2.47
+Ligue 2,Red Star v Grenoble,0.548,1.83,1.91,2.48
+Primeira Liga,Moreirense v Famalicao,0.547,1.83,1.62,2.49
+Championship,Blackburn v Derby,0.542,1.84,1.83,2.51
+Segunda,Granada v Girona,0.541,1.85,1.78,2.51
+Championship,QPR v Watford,0.541,1.85,2.2,2.51
+Serie A,Lecce v Sassuolo,0.536,1.87,2.05,2.53
+Scot League One,East Kilbride v East Fife,0.531,1.88,2.55,2.55
+Segunda,Valladolid v Tenerife,0.53,1.89,1.75,2.55
+Belgian Pro League,Anderlecht v Charleroi,0.529,1.89,2.15,2.56
+Primeira Liga,Gil Vicente v Sp Lisbon,0.528,1.89,2.1,2.56
+Scot League One,Peterhead v Hamilton,0.526,1.9,2.15,2.57
+Segunda,Leganes v Ceuta,0.525,1.91,2.05,2.57
+Serie B,Avellino v Empoli,0.525,1.91,1.91,2.58
+Scot League One,Montrose v Airdrie Utd,0.52,1.92,2.25,2.59
+Belgian Pro League,Genk v Oud-Heverlee Leuven,0.517,1.94,2.38,2.61
+La Liga,La Coruna v Ath Bilbao,0.516,1.94,1.91,2.61
+Ligue 1,Auxerre v Toulouse,0.515,1.94,2.1,2.61
+Eng League Two,Bristol Rvs v Accrington,0.514,1.94,2.0,2.62
+Eng League Two,Oldham v Gillingham,0.512,1.95,1.9,2.63
+Scot Premiership,Falkirk v Aberdeen,0.512,1.95,2.1,2.62
+Ligue 1,Paris SG v Paris FC,0.51,1.96,2.75,2.63
+Championship,Preston v Middlesbrough,0.501,2.0,2.5,2.67
+Belgian Pro League,RAAL La Louviere v Antwerp,0.497,2.01,1.95,2.69
+Belgian Pro League,Waregem v Standard,0.492,2.03,2.1,2.71
+Eng League One,Luton v Wigan,0.49,2.04,2.4,2.71
+Serie A,Atalanta v Genoa,0.482,2.07,2.2,2.75
+Eng League Two,Shrewsbury v Port Vale,0.477,2.1,1.73,2.77
+Scot Premiership,Dundee United v St Mirren,0.472,2.12,2.88,2.79
+Eng League One,Burton v Reading,0.472,2.12,2.2,2.79
+Eredivisie,Zwolle v Excelsior,0.467,2.14,2.15,2.81
+Championship,Wolves v Millwall,0.465,2.15,2.25,2.82
+La Liga,Levante v Alaves,0.461,2.17,1.91,2.84
+Eng League One,Leicester v Sheffield Weds,0.46,2.17,2.6,2.84
+La Liga,Villarreal v Vallecano,0.46,2.17,2.45,2.84
+Greek Super League,Kifisia v OFI Crete,0.46,2.17,1.8,2.84
+Ligue 1,Lyon v Marseille,0.459,2.18,2.15,2.84
+Serie A,Lazio v Roma,0.459,2.18,2.38,2.84
+Segunda,Cordoba v Castellon,0.456,2.2,2.55,2.86
+Serie B,Sampdoria v Vicenza,0.453,2.21,1.8,2.87
+Turkish Super Lig,Alanyaspor v Samsunspor,0.452,2.21,1.95,2.87
+Belgian Pro League,Gent v St Truiden,0.451,2.22,2.1,2.88
+La Liga,Ath Madrid v Valencia,0.451,2.22,2.2,2.88
+Scot Championship,Inverness C v Queens Park,0.448,2.23,2.15,2.89
+Belgian Pro League,Mechelen v St. Gilloise,0.447,2.23,2.35,2.89
+Turkish Super Lig,Fenerbahce v Trabzonspor,0.443,2.26,2.88,2.91
+Eng League One,Oxford v Blackpool,0.441,2.27,2.4,2.92
+Championship,Lincoln v Norwich,0.437,2.29,2.1,2.94
+Eng League One,Peterboro v Barnsley,0.436,2.29,2.7,2.94
+Eng League Two,Rotherham v Walsall,0.435,2.3,2.15,2.95
+2.Bundesliga,Braunschweig v Karlsruhe,0.432,2.32,2.3,2.96
+Bundesliga,Dortmund v Augsburg,0.432,2.32,3.0,2.96
+Eng League One,Huddersfield v Leyton Orient,0.428,2.34,2.55,2.98
+Segunda,Oviedo v Sociedad B,0.426,2.35,1.95,2.99
+Eng League Two,Tranmere v York,0.421,2.38,2.2,3.01
+Segunda,Almeria v Albacete,0.42,2.38,2.2,3.01
+La Liga,Elche v Sevilla,0.42,2.38,1.91,3.01
+Segunda,Eldense v Andorra,0.42,2.38,1.91,3.01
+Serie B,Modena v Catanzaro,0.417,2.4,2.2,3.03
+Serie B,Mantova v Benevento,0.416,2.4,2.0,3.03
+Scot Championship,Raith Rvs v Morton,0.414,2.42,1.87,3.04
+Serie B,Cesena v Palermo,0.412,2.43,2.1,3.05
+Eng League Two,Chesterfield v Grimsby,0.406,2.46,2.3,3.08
+Bundesliga,Mainz v Freiburg,0.405,2.47,2.15,3.08
+Scot League Two,Annan Athletic v Edinburgh City,0.405,2.47,2.1,3.08
+Eng League One,Mansfield v Wycombe,0.401,2.49,2.25,3.1
+Scot Premiership,Kilmarnock v Dundee,0.401,2.49,2.25,3.1
+Serie B,Pisa v Ascoli,0.396,2.53,2.1,3.13
+La Liga,Real Madrid v Osasuna,0.394,2.54,3.75,3.13
+Ligue 1,Nice v Lens,0.389,2.57,2.35,3.16
+Scot Premiership,Hearts v Motherwell,0.389,2.57,2.55,3.15
+Ligue 2,Pau FC v St Etienne,0.388,2.58,1.95,3.16
+Eng League One,Doncaster v Bromley,0.387,2.58,2.38,3.17
+Turkish Super Lig,Gaziantep v Besiktas,0.386,2.59,2.55,3.17
+Eredivisie,AZ Alkmaar v Nijmegen,0.382,2.62,3.25,3.19
+Ligue 1,Angers v Strasbourg,0.375,2.66,2.2,3.22
+Championship,Bolton v Wrexham,0.373,2.68,1.7,3.24
+Primeira Liga,Benfica v Sp Braga,0.372,2.69,2.38,3.24
+Eng League Two,Cheltenham v Crewe,0.368,2.72,2.1,3.26
+Ligue 2,Laval v Dunkerque,0.367,2.73,2.0,3.26
+Scot League One,Cove Rangers v Queen of Sth,0.365,2.74,2.38,3.27
+2.Bundesliga,Hertha v Darmstadt,0.36,2.78,3.0,3.3
+Championship,Sheffield United v Burnley,0.346,2.89,2.1,3.37
+Primeira Liga,Porto v Estrela,0.344,2.91,2.6,3.38
+Eredivisie,Utrecht v For Sittard,0.343,2.92,2.45,3.38
+Bundesliga,FC Koln v RB Leipzig,0.337,2.96,3.0,3.41
+Championship,West Ham v Bristol City,0.336,2.97,2.4,3.42
+Turkish Super Lig,Eyupspor v Galatasaray,0.332,3.01,3.4,3.44
+Turkish Super Lig,Rizespor v Buyuksehyr,0.331,3.02,2.75,3.44
+Segunda,Las Palmas v Celta B,0.331,3.02,2.38,3.45
+Bundesliga,M'gladbach v Ein Frankfurt,0.328,3.05,3.1,3.46
+Greek Super League,AEK v Volos NFC,0.322,3.1,3.0,3.49
+Eredivisie,Heerenveen v Go Ahead Eagles,0.322,3.1,3.0,3.49
+Bundesliga,Werder Bremen v Leverkusen,0.314,3.18,3.25,3.54
+Bundesliga,Stuttgart v Union Berlin,0.304,3.29,3.2,3.59
+Eng League One,Milton Keynes Dons v Cambridge,0.297,3.36,2.1,3.63
+2.Bundesliga,Magdeburg v Nurnberg,0.286,3.49,2.88,3.69
+Premier League,Crystal Palace v Man United,0.283,3.54,2.55,3.72
+Premier League,Man City v Chelsea,0.282,3.54,2.88,3.72
+Championship,Cardiff v Southampton,0.27,3.7,3.25,3.79
+Scot League Two,Spartans v Stirling,0.26,3.85,3.0,3.86
+Scot League Two,Clyde v Elgin,0.259,3.86,2.38,3.86
+Scot League One,Alloa v Ross County,0.258,3.88,2.63,3.87
+Eredivisie,Groningen v Feyenoord,0.256,3.9,3.0,3.88
+Bundesliga,Hoffenheim v Bayern Munich,0.243,4.11,3.6,3.96
+Ligue 1,Rennes v Monaco,0.219,4.56,2.3,4.13
+Eredivisie,Ajax v Cambuur,0.213,4.69,4.0,4.18
+Serie A,Inter v Torino,0.18,5.56,3.0,4.45
+Eredivisie,PSV Eindhoven v Telstar,0.179,5.59,5.2,4.46
+La Liga,Betis v Santander,0.168,5.94,3.8,4.55
+Belgian Pro League,Club Brugge v Westerlo,0.132,7.6,4.5,4.92
+La Liga,Malaga v Barcelona,0.093,10.72,4.5,5.44
